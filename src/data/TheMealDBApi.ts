@@ -5,7 +5,6 @@ export const fetchRandomMeal = async () => {
   try {
     const response = await fetch(`${PATH}/random.php`);
     const json = await response.json();
-    console.log(json);
     return json.meals;
   } catch (error) {
     console.error(error);
