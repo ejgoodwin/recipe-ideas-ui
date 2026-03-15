@@ -15,12 +15,19 @@ export const RandomMealGenerator = () => {
 
   return (
     <div className='random-meal-generator' style={{ paddingTop: '20px' }}>
-      <h1>Let us pick a meal for you</h1>
-      <button onClick={handleClick}>
-        {mealData.length > 0 ?
-          "I don't fancy that, try again"
-        : 'Suggest a random meal'}
-      </button>
+      <div className='random-meal-generator__header'>
+        <h1 className='text-2xl/7 font-bold mb-3'>
+          Let us pick a meal for you
+        </h1>
+        <button
+          className='bg-lime-400 hover:bg-lime-300 font-bold py-2 px-4 rounded'
+          onClick={handleClick}
+        >
+          {mealData.length > 0 ?
+            "I don't fancy that, try again"
+          : 'Suggest a random meal'}
+        </button>
+      </div>
       <div>
         {mealData.map((meal) => (
           <div className='meal-container'>
