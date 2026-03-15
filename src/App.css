@@ -3,15 +3,6 @@
   background-size: cover;
   background-position: center;
   min-height: 100vh;
-  text-align: center;
-}
-
-.meal-container {
-  background: white;
-  display: flex;
-  gap: 12px;
-  margin: 10px;
-  padding: 20px;
 }
 
 .random-meal-generator {
